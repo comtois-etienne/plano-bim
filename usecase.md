@@ -87,12 +87,30 @@ An attribute describes every object of a type: a room number, an area, a photo. 
 | Numbers | Integer, Number |
 | Measurements | Length, Distance, Area, Volume, Angle, Slope, Speed, Time, Mass Density |
 | Costs | Currency, Cost per Area |
+| Totals | Children Summation, Attribute Summation |
 | Other | Boolean, Date, Image, Object Reference |
 
 - **Reorder** attributes with the handle or the position number. The first one is marked **Primary** and names the objects.
 - **Edit** renames an attribute. **Delete** removes it and all its values, after confirmation.
 - The built-in `guid` can be moved but not edited or deleted.
 - **Multiline Text** can display other attributes and images inside the text. See an [example](#show-an-instance-attribute-on-a-sheet).
+
+### Add up values
+
+Choose what a summation adds in the **Attributes** tab, when you create or edit the attribute. Every object of the type shares the choice, and its card shows the total, updated when a value changes. For an instance attribute, choose on the object's card instead.
+
+- **Children Summation** adds one attribute of the direct children, for example the area of the rooms of a storey. Choose the children type, then enter the GUID of its attribute.
+- **Attribute Summation** adds attributes of the same object, for example several Children Summations. The top one defines the unit; the others must have the same type.
+
+Each field shows the attribute's name. Click it to edit the GUID, or clear the GUID to remove the attribute. An invalid GUID is shown in red with its cause and left out of the total. Only numbers, measurements and costs can be added. The total is 0 when the object has no children of the chosen type.
+
+![Children Summation adding the area of the rooms](images/26-children-summation.png)
+
+![Attribute Summation adding the rooms area and the terrace area](images/27-attribute-summation.png)
+
+The card of the storey shows both totals:
+
+![Totals on the card of a storey](images/28-summation-totals.png)
 
 ### Choose units
 
