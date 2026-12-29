@@ -199,7 +199,7 @@ The card and the exported sheet show the instance attribute's value in place of 
 
 ### Pages and settings
 
-The first page is **Main**, and it is required. Long Multiline Text continues on the **Middle** pages, then on the **Overflow** page, which repeats as needed.
+The first page is **Main**, and it is required. Long Multiline Text continues on the **Extra** pages, then on the **Overflow** page, which repeats as needed.
 
 **Template settings** controls the order of the types, the blank pages, and which types are included.
 
